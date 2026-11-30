@@ -8,9 +8,6 @@
     "./parse": "./parse.ts"
   },
   "files": ["+.ts", "parse.ts", "update.ts", "awesome-cli-apps.json"],
-  "bin": {
-    "_update-awesome-cli-apps": "./update.ts"
-  },
   "scripts": {
     "test": "bun test",
     "check": "tsc --noEmit"
