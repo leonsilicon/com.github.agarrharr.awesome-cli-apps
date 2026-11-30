@@ -1,0 +1,27 @@
+{
+  "name": "@leonsilicon/com.github.agarrharr.awesome-cli-apps",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Awesome CLI Apps catalog snapshot from a pinned agarrharr/awesome-cli-apps revision",
+  "exports": {
+    ".": "./+.ts",
+    "./parse": "./parse.ts"
+  },
+  "files": ["+.ts", "parse.ts", "update.ts", "awesome-cli-apps.json"],
+  "bin": {
+    "_update-awesome-cli-apps": "./update.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonsilicon/com.github.agarrharr.awesome-cli-apps.git"
+  },
+  "license": "MIT"
+}

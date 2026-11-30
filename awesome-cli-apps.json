@@ -1,0 +1,3766 @@
+{
+  "revision": "1f85964177eefd08469005b0c47d09c7c729cfd6",
+  "listings": [
+    {
+      "id": "entertainment/newsboat",
+      "name": "newsboat",
+      "url": "https://github.com/newsboat/newsboat",
+      "category": "Entertainment"
+    },
+    {
+      "id": "entertainment/mal-cli",
+      "name": "mal-cli",
+      "url": "https://github.com/L4z3x/mal-cli",
+      "category": "Entertainment"
+    },
+    {
+      "id": "entertainment/golazo",
+      "name": "golazo",
+      "url": "https://github.com/0xjuanma/golazo",
+      "category": "Entertainment"
+    },
+    {
+      "id": "entertainment/music/cmus",
+      "name": "cmus",
+      "url": "https://github.com/cmus/cmus",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/instant-music-downloader",
+      "name": "Instant-Music-Downloader",
+      "url": "https://github.com/yask123/Instant-Music-Downloader",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/itunes-remote",
+      "name": "itunes-remote",
+      "url": "https://github.com/mischah/itunes-remote",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/pianobar",
+      "name": "pianobar",
+      "url": "https://6xq.net/pianobar/",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/somafm-cli",
+      "name": "somafm-cli",
+      "url": "https://github.com/rockymadden/somafm-cli",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/mpd",
+      "name": "mpd",
+      "url": "https://github.com/MusicPlayerDaemon/MPD",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/ncmpcpp",
+      "name": "ncmpcpp",
+      "url": "https://github.com/arybczak/ncmpcpp",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/moc",
+      "name": "moc",
+      "url": "https://moc.daper.net/",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/musikcube",
+      "name": "musikcube",
+      "url": "https://github.com/clangen/musikcube",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/beets",
+      "name": "beets",
+      "url": "https://github.com/beetbox/beets",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/spotatui",
+      "name": "spotatui",
+      "url": "https://github.com/LargeModGames/spotatui",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/swaglyrics-for-spotify",
+      "name": "swaglyrics-for-spotify",
+      "url": "https://github.com/SwagLyrics/SwagLyrics-For-Spotify",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/dzr",
+      "name": "dzr",
+      "url": "https://github.com/yne/dzr",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/radio-active",
+      "name": "radio-active",
+      "url": "https://github.com/deep5050/radio-active",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/mpvc",
+      "name": "mpvc",
+      "url": "https://github.com/gmt4/mpvc",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/tuisic",
+      "name": "TUISIC",
+      "url": "https://github.com/Dark-Kernel/tuisic",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/termusic",
+      "name": "termusic",
+      "url": "https://github.com/tramhao/termusic",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/ytm-player",
+      "name": "ytm-player",
+      "url": "https://github.com/peternaame-boop/ytm-player",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/tunein-cli",
+      "name": "tunein-cli",
+      "url": "https://github.com/tsirysndr/tunein-cli",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/cliamp",
+      "name": "cliamp",
+      "url": "https://github.com/bjarneo/cliamp",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/music/mpv-music",
+      "name": "mpv-music",
+      "url": "https://github.com/FurqanHun/mpv-music",
+      "category": "Entertainment",
+      "subgroup": "Music"
+    },
+    {
+      "id": "entertainment/video/youtube-dl",
+      "name": "youtube-dl",
+      "url": "https://github.com/ytdl-org/youtube-dl",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/streamlink",
+      "name": "streamlink",
+      "url": "https://github.com/streamlink/streamlink",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/mps-youtube",
+      "name": "mps-youtube",
+      "url": "https://github.com/mps-youtube/mps-youtube",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/mpv",
+      "name": "mpv",
+      "url": "https://mpv.io",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/editly",
+      "name": "editly",
+      "url": "https://github.com/mifi/editly",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/yt-dlp",
+      "name": "yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/cinema",
+      "name": "cinema",
+      "url": "https://github.com/marm00/cinema",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/video/capcut-cli",
+      "name": "capcut-cli",
+      "url": "https://github.com/renezander030/capcut-cli",
+      "category": "Entertainment",
+      "subgroup": "Video"
+    },
+    {
+      "id": "entertainment/movies/moviemon",
+      "name": "moviemon",
+      "url": "https://github.com/iCHAIT/moviemon",
+      "category": "Entertainment",
+      "subgroup": "Movies"
+    },
+    {
+      "id": "entertainment/movies/movie",
+      "name": "movie",
+      "url": "https://github.com/mayankchd/movie",
+      "category": "Entertainment",
+      "subgroup": "Movies"
+    },
+    {
+      "id": "entertainment/games/dwarf-fortress",
+      "name": "Dwarf Fortress",
+      "url": "https://www.bay12games.com/dwarves/",
+      "category": "Entertainment",
+      "subgroup": "Games"
+    },
+    {
+      "id": "entertainment/games/cataclysm-dda",
+      "name": "Cataclysm-DDA",
+      "url": "https://cataclysmdda.org",
+      "category": "Entertainment",
+      "subgroup": "Games"
+    },
+    {
+      "id": "entertainment/games/pokete",
+      "name": "Pokete",
+      "url": "https://github.com/lxgr-linux/Pokete",
+      "category": "Entertainment",
+      "subgroup": "Games"
+    },
+    {
+      "id": "entertainment/games/nethack",
+      "name": "NetHack",
+      "url": "https://www.nethack.org",
+      "category": "Entertainment",
+      "subgroup": "Games"
+    },
+    {
+      "id": "entertainment/books/epr",
+      "name": "epr",
+      "url": "https://github.com/wustho/epr",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/books/epy",
+      "name": "epy",
+      "url": "https://github.com/wustho/epy",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/books/bible-js-cli",
+      "name": "Bible.Js CLI",
+      "url": "https://github.com/BibleJS/BibleApp",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/books/speedread",
+      "name": "SpeedRead",
+      "url": "https://github.com/sunsations/speed_read",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/books/medium-cli",
+      "name": "medium-cli",
+      "url": "https://github.com/djadmin/medium-cli",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/books/hygg",
+      "name": "hygg",
+      "url": "https://github.com/kruserr/hygg",
+      "category": "Entertainment",
+      "subgroup": "Books"
+    },
+    {
+      "id": "entertainment/chat/weechat",
+      "name": "WeeChat",
+      "url": "https://weechat.org/",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "entertainment/chat/irssi",
+      "name": "irssi",
+      "url": "https://github.com/irssi/irssi",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "entertainment/chat/kirc",
+      "name": "kirc",
+      "url": "https://github.com/mcpcpc/kirc",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "entertainment/chat/concord",
+      "name": "concord",
+      "url": "https://github.com/chojs23/concord",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "entertainment/chat/signal-cli",
+      "name": "signal-cli",
+      "url": "https://github.com/AsamK/signal-cli",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "entertainment/chat/tlgr",
+      "name": "tlgr",
+      "url": "https://github.com/tlgrcli/tlgr",
+      "category": "Entertainment",
+      "subgroup": "Chat"
+    },
+    {
+      "id": "development/legit",
+      "name": "legit",
+      "url": "https://github.com/captainsafia/legit",
+      "category": "Development"
+    },
+    {
+      "id": "development/mklicense",
+      "name": "mklicense",
+      "url": "https://github.com/cezaraugusto/mklicense",
+      "category": "Development"
+    },
+    {
+      "id": "development/rebound",
+      "name": "rebound",
+      "url": "https://github.com/shobrook/rebound",
+      "category": "Development"
+    },
+    {
+      "id": "development/foy",
+      "name": "foy",
+      "url": "https://github.com/zaaack/foy",
+      "category": "Development"
+    },
+    {
+      "id": "development/just",
+      "name": "just",
+      "url": "https://github.com/casey/just",
+      "category": "Development"
+    },
+    {
+      "id": "development/bcal",
+      "name": "bcal",
+      "url": "https://github.com/jarun/bcal",
+      "category": "Development"
+    },
+    {
+      "id": "development/bitwise",
+      "name": "bitwise",
+      "url": "https://github.com/mellowcandle/bitwise",
+      "category": "Development"
+    },
+    {
+      "id": "development/cgasm",
+      "name": "cgasm",
+      "url": "https://github.com/bnagy/cgasm",
+      "category": "Development"
+    },
+    {
+      "id": "development/grex",
+      "name": "grex",
+      "url": "https://github.com/pemistahl/grex",
+      "category": "Development"
+    },
+    {
+      "id": "development/iola",
+      "name": "iola",
+      "url": "https://github.com/pvarentsov/iola",
+      "category": "Development"
+    },
+    {
+      "id": "development/add-gitignore",
+      "name": "add-gitignore",
+      "url": "https://github.com/TejasQ/add-gitignore",
+      "category": "Development"
+    },
+    {
+      "id": "development/is-up-cli",
+      "name": "is-up-cli",
+      "url": "https://github.com/sindresorhus/is-up-cli",
+      "category": "Development"
+    },
+    {
+      "id": "development/reachable",
+      "name": "reachable",
+      "url": "https://github.com/italolelis/reachable",
+      "category": "Development"
+    },
+    {
+      "id": "development/diff2html-cli",
+      "name": "diff2html-cli",
+      "url": "https://github.com/rtfpessoa/diff2html-cli",
+      "category": "Development"
+    },
+    {
+      "id": "development/mk",
+      "name": "mk",
+      "url": "https://github.com/pycontribs/mk",
+      "category": "Development"
+    },
+    {
+      "id": "development/dotenv-diff",
+      "name": "dotenv-diff",
+      "url": "https://github.com/Chrilleweb/dotenv-diff",
+      "category": "Development"
+    },
+    {
+      "id": "development/ota",
+      "name": "ota",
+      "url": "https://github.com/ota-run/ota",
+      "category": "Development"
+    },
+    {
+      "id": "development/herdr-reviewr",
+      "name": "herdr-reviewr",
+      "url": "https://github.com/persiyanov/herdr-reviewr",
+      "category": "Development"
+    },
+    {
+      "id": "development/text-editors/emacs",
+      "name": "emacs",
+      "url": "https://github.com/emacs-mirror/emacs",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/vim",
+      "name": "vim",
+      "url": "https://github.com/vim/vim",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/neovim",
+      "name": "neovim",
+      "url": "https://github.com/neovim/neovim",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/kakoune",
+      "name": "kakoune",
+      "url": "https://github.com/mawww/kakoune",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/micro",
+      "name": "micro",
+      "url": "https://github.com/zyedidia/micro",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/o",
+      "name": "o",
+      "url": "https://github.com/xyproto/o",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/helix",
+      "name": "helix",
+      "url": "https://github.com/helix-editor/helix",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/prosaic",
+      "name": "Prosaic",
+      "url": "https://github.com/DimwitLabs/Prosaic",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/text-editors/microsoft-edit",
+      "name": "Microsoft Edit",
+      "url": "https://github.com/microsoft/edit",
+      "category": "Development",
+      "subgroup": "Text Editors"
+    },
+    {
+      "id": "development/frontend-development/caniuse-cmd",
+      "name": "caniuse-cmd",
+      "url": "https://github.com/sgentle/caniuse-cmd",
+      "category": "Development",
+      "subgroup": "Frontend Development"
+    },
+    {
+      "id": "development/frontend-development/strip-css-comments-cli",
+      "name": "strip-css-comments-cli",
+      "url": "https://github.com/sindresorhus/strip-css-comments-cli",
+      "category": "Development",
+      "subgroup": "Frontend Development"
+    },
+    {
+      "id": "development/frontend-development/viewport-list-cli",
+      "name": "viewport-list-cli",
+      "url": "https://github.com/kevva/viewport-list-cli",
+      "category": "Development",
+      "subgroup": "Frontend Development"
+    },
+    {
+      "id": "development/frontend-development/surge",
+      "name": "surge",
+      "url": "https://surge.sh",
+      "category": "Development",
+      "subgroup": "Frontend Development"
+    },
+    {
+      "id": "development/public-localhost/localtunnel",
+      "name": "localtunnel",
+      "url": "https://github.com/localtunnel/localtunnel",
+      "category": "Development",
+      "subgroup": "Public localhost"
+    },
+    {
+      "id": "development/public-localhost/tunnelmole",
+      "name": "tunnelmole",
+      "url": "https://github.com/robbie-cahill/tunnelmole-client",
+      "category": "Development",
+      "subgroup": "Public localhost"
+    },
+    {
+      "id": "development/public-localhost/ngrok",
+      "name": "ngrok",
+      "url": "https://ngrok.com/",
+      "category": "Development",
+      "subgroup": "Public localhost"
+    },
+    {
+      "id": "development/public-localhost/ytunnel",
+      "name": "ytunnel",
+      "url": "https://github.com/yetidevworks/ytunnel",
+      "category": "Development",
+      "subgroup": "Public localhost"
+    },
+    {
+      "id": "development/mobile-development/mobicon-cli",
+      "name": "mobicon-cli",
+      "url": "https://github.com/SamVerschueren/mobicon-cli",
+      "category": "Development",
+      "subgroup": "Mobile Development"
+    },
+    {
+      "id": "development/mobile-development/mobisplash-cli",
+      "name": "mobisplash-cli",
+      "url": "https://github.com/SamVerschueren/mobisplash-cli",
+      "category": "Development",
+      "subgroup": "Mobile Development"
+    },
+    {
+      "id": "development/mobile-development/deviceframe",
+      "name": "deviceframe",
+      "url": "https://github.com/c0bra/deviceframe",
+      "category": "Development",
+      "subgroup": "Mobile Development"
+    },
+    {
+      "id": "development/database/mycli",
+      "name": "mycli",
+      "url": "https://github.com/dbcli/mycli",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/pgcli",
+      "name": "pgcli",
+      "url": "https://github.com/dbcli/pgcli",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/sqlline",
+      "name": "sqlline",
+      "url": "https://github.com/julianhyde/sqlline",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/iredis",
+      "name": "iredis",
+      "url": "https://github.com/laixintao/iredis",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/usql",
+      "name": "usql",
+      "url": "https://github.com/xo/usql",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/rdsai-cli",
+      "name": "rdsai-cli",
+      "url": "https://github.com/aliyun/rdsai-cli",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/squix",
+      "name": "squix",
+      "url": "https://github.com/eduardofuncao/squix",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/database/pgxcli",
+      "name": "pgxcli",
+      "url": "https://github.com/Balaji01-4D/pgxcli",
+      "category": "Development",
+      "subgroup": "Database"
+    },
+    {
+      "id": "development/devops/htconvert",
+      "name": "htconvert",
+      "url": "https://github.com/lukechilds/htconvert",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/saws",
+      "name": "SAWS",
+      "url": "https://github.com/donnemartin/saws",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/s3cmd",
+      "name": "s3cmd",
+      "url": "https://github.com/s3tools/s3cmd",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/pm2",
+      "name": "pm2",
+      "url": "https://github.com/Unitech/pm2",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/ops",
+      "name": "ops",
+      "url": "https://github.com/nanovms/ops",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/flog",
+      "name": "flog",
+      "url": "https://github.com/mingrammer/flog",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/k9s",
+      "name": "k9s",
+      "url": "https://github.com/derailed/k9s",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/pingme",
+      "name": "PingMe",
+      "url": "https://github.com/kha7iq/pingme",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/ipfs-deploy",
+      "name": "ipfs-deploy",
+      "url": "https://github.com/agentofuser/ipfs-deploy",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/discharge",
+      "name": "Discharge",
+      "url": "https://github.com/brandonweiss/discharge",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/updatecli",
+      "name": "updatecli",
+      "url": "https://github.com/updatecli/updatecli",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/telert",
+      "name": "telert",
+      "url": "https://github.com/navig-me/telert",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/logdy",
+      "name": "logdy",
+      "url": "https://github.com/logdyhq/logdy-core",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/s5cmd",
+      "name": "s5cmd",
+      "url": "https://github.com/peak/s5cmd",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/updo",
+      "name": "updo",
+      "url": "https://github.com/Owloops/updo",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/cronboard",
+      "name": "cronboard",
+      "url": "https://github.com/antoniorodr/Cronboard",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/s3m",
+      "name": "s3m",
+      "url": "https://github.com/s3m/s3m",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/bencher",
+      "name": "bencher",
+      "url": "https://github.com/bencherdev/bencher",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/devops/runwisp",
+      "name": "RunWisp",
+      "url": "https://github.com/runwisp/runwisp",
+      "category": "Development",
+      "subgroup": "Devops"
+    },
+    {
+      "id": "development/docker/lstags",
+      "name": "lstags",
+      "url": "https://github.com/ivanilves/lstags",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/dockly",
+      "name": "dockly",
+      "url": "https://github.com/lirantal/dockly",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/lazydocker",
+      "name": "lazydocker",
+      "url": "https://github.com/jesseduffield/lazydocker",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/docker-pushrm",
+      "name": "docker-pushrm",
+      "url": "https://github.com/christian-korneck/docker-pushrm",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/ctop",
+      "name": "ctop",
+      "url": "https://github.com/bcicen/ctop",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/decompose",
+      "name": "decompose",
+      "url": "https://github.com/s0rg/decompose",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/docker/kool",
+      "name": "kool",
+      "url": "https://github.com/kool-dev/kool",
+      "category": "Development",
+      "subgroup": "Docker"
+    },
+    {
+      "id": "development/release/release-it",
+      "name": "release-it",
+      "url": "https://github.com/webpro/release-it",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/release/clog",
+      "name": "clog",
+      "url": "https://github.com/clog-tool/clog-cli",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/release/np",
+      "name": "np",
+      "url": "https://github.com/sindresorhus/np",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/release/release",
+      "name": "release",
+      "url": "https://github.com/vercel/release",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/release/semantic-release",
+      "name": "semantic-release",
+      "url": "https://github.com/semantic-release/semantic-release",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/release/vmn",
+      "name": "vmn",
+      "url": "https://github.com/progovoy/vmn",
+      "category": "Development",
+      "subgroup": "Release"
+    },
+    {
+      "id": "development/npm/npm-name-cli",
+      "name": "npm-name-cli",
+      "url": "https://github.com/sindresorhus/npm-name-cli",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/npm-user-cli",
+      "name": "npm-user-cli",
+      "url": "https://github.com/sindresorhus/npm-user-cli",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/npm-home",
+      "name": "npm-home",
+      "url": "https://github.com/sindresorhus/npm-home",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/pkg-dir-cli",
+      "name": "pkg-dir-cli",
+      "url": "https://github.com/sindresorhus/pkg-dir-cli",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/npm-check-updates",
+      "name": "npm-check-updates",
+      "url": "https://github.com/tjunnone/npm-check-updates",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/updates",
+      "name": "updates",
+      "url": "https://github.com/silverwind/updates",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/wipe-modules",
+      "name": "wipe-modules",
+      "url": "https://github.com/bntzio/wipe-modules",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/npm/npm-deprecated-check",
+      "name": "npm-deprecated-check",
+      "url": "https://github.com/KID-joker/npm-deprecated-check",
+      "category": "Development",
+      "subgroup": "Npm"
+    },
+    {
+      "id": "development/boilerplate/yo",
+      "name": "yo",
+      "url": "https://github.com/yeoman/yo",
+      "category": "Development",
+      "subgroup": "Boilerplate"
+    },
+    {
+      "id": "development/boilerplate/boilr",
+      "name": "boilr",
+      "url": "https://github.com/tmrts/boilr",
+      "category": "Development",
+      "subgroup": "Boilerplate"
+    },
+    {
+      "id": "development/boilerplate/cookiecutter",
+      "name": "cookiecutter",
+      "url": "https://github.com/audreyr/cookiecutter",
+      "category": "Development",
+      "subgroup": "Boilerplate"
+    },
+    {
+      "id": "development/boilerplate/mevn-cli",
+      "name": "mevn-cli",
+      "url": "https://github.com/madlabsinc/mevn-cli",
+      "category": "Development",
+      "subgroup": "Boilerplate"
+    },
+    {
+      "id": "development/boilerplate/scaffold-static",
+      "name": "scaffold-static",
+      "url": "https://github.com/jamesgeorge007/scaffold-static",
+      "category": "Development",
+      "subgroup": "Boilerplate"
+    },
+    {
+      "id": "development/http-server/serve",
+      "name": "serve",
+      "url": "https://github.com/vercel/serve",
+      "category": "Development",
+      "subgroup": "HTTP Server"
+    },
+    {
+      "id": "development/http-server/simplehttp",
+      "name": "simplehttp",
+      "url": "https://github.com/snwfdhmp/simplehttp",
+      "category": "Development",
+      "subgroup": "HTTP Server"
+    },
+    {
+      "id": "development/http-server/shell2http",
+      "name": "shell2http",
+      "url": "https://github.com/msoap/shell2http",
+      "category": "Development",
+      "subgroup": "HTTP Server"
+    },
+    {
+      "id": "development/http-client/httpie",
+      "name": "HTTPie",
+      "url": "https://github.com/httpie/httpie",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/http-client/http-prompt",
+      "name": "HTTP Prompt",
+      "url": "https://github.com/eliangcs/http-prompt",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/http-client/ain",
+      "name": "ain",
+      "url": "https://github.com/jonaslu/ain",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/http-client/curlie",
+      "name": "curlie",
+      "url": "https://github.com/rs/curlie",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/http-client/atac",
+      "name": "ATAC",
+      "url": "https://github.com/Julien-cpsn/ATAC",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/http-client/httptap",
+      "name": "httptap",
+      "url": "https://github.com/ozeranskii/httptap",
+      "category": "Development",
+      "subgroup": "HTTP Client"
+    },
+    {
+      "id": "development/testing/shellspec",
+      "name": "shellspec",
+      "url": "https://github.com/shellspec/shellspec",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "development/testing/gdb-dashboard",
+      "name": "gdb-dashboard",
+      "url": "https://github.com/cyrus-and/gdb-dashboard",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "development/testing/loadtest",
+      "name": "loadtest",
+      "url": "https://github.com/alexfernandez/loadtest",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "development/testing/step-ci",
+      "name": "Step CI",
+      "url": "https://github.com/stepci/stepci",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "development/testing/bats-core",
+      "name": "bats-core",
+      "url": "https://github.com/bats-core/bats-core",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "development/testing/cmdperf",
+      "name": "cmdperf",
+      "url": "https://github.com/miklosn/cmdperf",
+      "category": "Development",
+      "subgroup": "Testing"
+    },
+    {
+      "id": "productivity/doing",
+      "name": "doing",
+      "url": "https://github.com/ttscoff/doing/",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/ffscreencast",
+      "name": "ffscreencast",
+      "url": "https://github.com/cytopia/ffscreencast",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/meetup-cli",
+      "name": "meetup-cli",
+      "url": "https://github.com/specious/meetup-cli",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/terjira",
+      "name": "terjira",
+      "url": "https://github.com/keepcosmos/terjira",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/ipt",
+      "name": "ipt",
+      "url": "https://github.com/drselump14/ipt",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/uber-cli",
+      "name": "uber-cli",
+      "url": "https://github.com/jaebradley/uber-cli",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/buku",
+      "name": "Buku",
+      "url": "https://github.com/jarun/Buku",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/fjira",
+      "name": "fjira",
+      "url": "https://github.com/mk-5/fjira",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/overtime",
+      "name": "OverTime",
+      "url": "https://github.com/diit/overtime-cli",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/cookcli",
+      "name": "CookCLI",
+      "url": "https://github.com/cooklang/CookCLI",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/hns",
+      "name": "hns",
+      "url": "https://github.com/primaprashant/hns",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/mynav",
+      "name": "mynav",
+      "url": "https://github.com/GianlucaP106/mynav",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/linear-tui",
+      "name": "linear-tui",
+      "url": "https://github.com/roeyazroel/linear-tui",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/jiratui",
+      "name": "jiratui",
+      "url": "https://github.com/whyisdifficult/jiratui",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/tiki",
+      "name": "tiki",
+      "url": "https://github.com/boolean-maybe/tiki",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/yapsnap",
+      "name": "yapsnap",
+      "url": "https://github.com/kouhxp/yapsnap",
+      "category": "Productivity"
+    },
+    {
+      "id": "productivity/time-tracking/timetrap",
+      "name": "Timetrap",
+      "url": "https://github.com/samg/timetrap",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/timewarrior",
+      "name": "Timewarrior",
+      "url": "https://github.com/GothenburgBitFactory/timewarrior",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/watson",
+      "name": "Watson",
+      "url": "https://github.com/TailorDev/Watson",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/utt",
+      "name": "utt",
+      "url": "https://github.com/larose/utt",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/bartib",
+      "name": "Bartib",
+      "url": "https://github.com/nikolassv/bartib",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/arttime",
+      "name": "arttime",
+      "url": "https://github.com/reportaman/arttime",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/tock",
+      "name": "Tock",
+      "url": "https://github.com/kriuchkov/tock",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/helm",
+      "name": "Helm",
+      "url": "https://github.com/0xjuanma/helm",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/time-tracking/focusd",
+      "name": "Focusd",
+      "url": "https://github.com/0xarchit/Focusd",
+      "category": "Productivity",
+      "subgroup": "Time Tracking"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/idea",
+      "name": "idea",
+      "url": "https://github.com/IonicaBizau/idea",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/geeknote",
+      "name": "geeknote",
+      "url": "https://github.com/vitaly-zdanevich/geeknote",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/taskwarrior",
+      "name": "Taskwarrior",
+      "url": "https://taskwarrior.org/",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/terminal-velocity",
+      "name": "Terminal velocity",
+      "url": "https://vhp.github.io/terminal_velocity/",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/eureka",
+      "name": "eureka",
+      "url": "https://github.com/simeg/eureka",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/sncli",
+      "name": "sncli",
+      "url": "https://github.com/insanum/sncli",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/td-cli",
+      "name": "td-cli",
+      "url": "https://github.com/darrikonn/td-cli",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/taskbook",
+      "name": "taskbook",
+      "url": "https://github.com/klaussinani/taskbook",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/dnote",
+      "name": "dnote",
+      "url": "https://github.com/dnote/dnote",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/nb",
+      "name": "nb",
+      "url": "https://github.com/xwmx/nb",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/notesmd-cli",
+      "name": "notesmd-cli",
+      "url": "https://github.com/Yakitrak/notesmd-cli",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/journalot",
+      "name": "journalot",
+      "url": "https://github.com/jtaylortech/journalot",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/rucola",
+      "name": "rucola",
+      "url": "https://github.com/Linus-Mussmaecher/rucola",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/kanban-bash",
+      "name": "kanban.bash",
+      "url": "https://github.com/coderofsalvation/kanban.bash",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/kanban",
+      "name": "kanban",
+      "url": "https://github.com/fulsomenko/kanban",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/gtasks",
+      "name": "gtasks",
+      "url": "https://github.com/BRO3886/gtasks",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/epiq",
+      "name": "epiq",
+      "url": "https://github.com/ljtn/epiq",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/feeling",
+      "name": "feeling",
+      "url": "https://github.com/qiz-li/feeling",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/note-taking-lists-task-management/confluence-cli",
+      "name": "confluence-cli",
+      "url": "https://github.com/pchuri/confluence-cli",
+      "category": "Productivity",
+      "subgroup": "Note Taking, Lists, Task Management"
+    },
+    {
+      "id": "productivity/email/neomutt",
+      "name": "NeoMutt",
+      "url": "https://neomutt.org",
+      "category": "Productivity",
+      "subgroup": "Email"
+    },
+    {
+      "id": "productivity/email/mail-duplicate",
+      "name": "mail-duplicate",
+      "url": "https://github.com/kdeldycke/mail-deduplicate",
+      "category": "Productivity",
+      "subgroup": "Email"
+    },
+    {
+      "id": "productivity/finance/ledger",
+      "name": "ledger",
+      "url": "https://ledger-cli.org/",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/hledger",
+      "name": "hledger",
+      "url": "https://hledger.org/",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/moeda",
+      "name": "moeda",
+      "url": "https://github.com/thompsonemerson/moeda",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/cash-cli",
+      "name": "cash-cli",
+      "url": "https://github.com/xxczaki/cash-cli",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/cointop",
+      "name": "cointop",
+      "url": "https://github.com/miguelmota/cointop",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/ticker",
+      "name": "ticker",
+      "url": "https://github.com/achannarasappa/ticker",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/finance/lakshmi",
+      "name": "lakshmi",
+      "url": "https://github.com/sarvjeets/lakshmi",
+      "category": "Productivity",
+      "subgroup": "Finance"
+    },
+    {
+      "id": "productivity/presentations/wopr",
+      "name": "WOPR",
+      "url": "https://github.com/yaronn/wopr",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/presentations/decktape",
+      "name": "decktape",
+      "url": "https://github.com/astefanutti/decktape",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/presentations/mdp",
+      "name": "mdp",
+      "url": "https://github.com/visit1985/mdp",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/presentations/sent",
+      "name": "sent",
+      "url": "https://tools.suckless.org/sent/",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/presentations/slides",
+      "name": "slides",
+      "url": "https://github.com/maaslalani/slides",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/presentations/marp",
+      "name": "marp",
+      "url": "https://github.com/marp-team/marp-cli",
+      "category": "Productivity",
+      "subgroup": "Presentations"
+    },
+    {
+      "id": "productivity/calendars/calcurse",
+      "name": "calcurse",
+      "url": "https://calcurse.org/",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/gcalcli",
+      "name": "gcalcli",
+      "url": "https://github.com/insanum/gcalcli",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/khal",
+      "name": "khal",
+      "url": "https://github.com/pimutils/khal",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/vdirsyncer",
+      "name": "vdirsyncer",
+      "url": "https://github.com/pimutils/vdirsyncer",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/remind",
+      "name": "remind",
+      "url": "https://dianne.skoll.ca/projects/remind/",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/birthday",
+      "name": "birthday",
+      "url": "https://github.com/IonicaBizau/birthday",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/ical",
+      "name": "ical",
+      "url": "https://github.com/BRO3886/ical",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "productivity/calendars/rem",
+      "name": "rem",
+      "url": "https://github.com/BRO3886/rem",
+      "category": "Productivity",
+      "subgroup": "Calendars"
+    },
+    {
+      "id": "utilities/aria2",
+      "name": "aria2",
+      "url": "https://github.com/tatsuhiro-t/aria2",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/bitly-client",
+      "name": "bitly-client",
+      "url": "https://github.com/specious/bitly-client",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/deadlink",
+      "name": "deadlink",
+      "url": "https://github.com/nschloe/deadlink",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/crawley",
+      "name": "crawley",
+      "url": "https://github.com/s0rg/crawley",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/kill-tabs",
+      "name": "kill-tabs",
+      "url": "https://github.com/sindresorhus/kill-tabs",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/alex",
+      "name": "alex",
+      "url": "https://github.com/get-alex/alex",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/clevercli",
+      "name": "clevercli",
+      "url": "https://github.com/clevercli/clevercli",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/octotype",
+      "name": "OctoType",
+      "url": "https://github.com/mahlquistj/octotype",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/gittype",
+      "name": "gittype",
+      "url": "https://github.com/unhappychoice/gittype",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/gravitype",
+      "name": "gravitype",
+      "url": "https://github.com/kanakOS01/gravitype",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/amazon-orders",
+      "name": "amazon-orders",
+      "url": "https://github.com/alexdlaird/amazon-orders",
+      "category": "Utilities"
+    },
+    {
+      "id": "utilities/macos/open-pip-cli",
+      "name": "open-pip-cli",
+      "url": "https://github.com/albinekb/open-pip-cli",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/osx-wifi-cli",
+      "name": "osx-wifi-cli",
+      "url": "https://github.com/danyshaanan/osx-wifi-cli",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/active-win-cli",
+      "name": "active-win-cli",
+      "url": "https://github.com/sindresorhus/active-win-cli",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/stronghold",
+      "name": "stronghold",
+      "url": "https://github.com/alichtman/stronghold",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/dark-mode",
+      "name": "dark-mode",
+      "url": "https://github.com/sindresorhus/dark-mode",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/clippy",
+      "name": "clippy",
+      "url": "https://github.com/neilberkman/clippy",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/anvil",
+      "name": "anvil",
+      "url": "https://github.com/0xjuanma/anvil",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/mole",
+      "name": "Mole",
+      "url": "https://github.com/tw93/Mole",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/macos/raccoon",
+      "name": "Raccoon",
+      "url": "https://github.com/thousandflowers/Raccoon",
+      "category": "Utilities",
+      "subgroup": "macOS"
+    },
+    {
+      "id": "utilities/terminal-sharing-utilities/gotty",
+      "name": "gotty",
+      "url": "https://github.com/yudai/gotty",
+      "category": "Utilities",
+      "subgroup": "Terminal Sharing Utilities"
+    },
+    {
+      "id": "utilities/terminal-sharing-utilities/warp",
+      "name": "warp",
+      "url": "https://github.com/spolu/warp",
+      "category": "Utilities",
+      "subgroup": "Terminal Sharing Utilities"
+    },
+    {
+      "id": "utilities/terminal-sharing-utilities/upterm",
+      "name": "upterm",
+      "url": "https://github.com/owenthereal/upterm",
+      "category": "Utilities",
+      "subgroup": "Terminal Sharing Utilities"
+    },
+    {
+      "id": "utilities/ssh/mosh",
+      "name": "mosh",
+      "url": "https://mosh.org/",
+      "category": "Utilities",
+      "subgroup": "SSH"
+    },
+    {
+      "id": "utilities/ssh/xxh",
+      "name": "xxh",
+      "url": "https://github.com/xxh/xxh",
+      "category": "Utilities",
+      "subgroup": "SSH"
+    },
+    {
+      "id": "utilities/network-utilities/get-port-cli",
+      "name": "get-port-cli",
+      "url": "https://github.com/sindresorhus/get-port-cli",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/is-reachable-cli",
+      "name": "is-reachable-cli",
+      "url": "https://github.com/beatfreaker/is-reachable-cli",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/acmetool",
+      "name": "acmetool",
+      "url": "https://github.com/hlandau/acmetool",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/certificate-ripper",
+      "name": "certificate-ripper",
+      "url": "https://github.com/Hakky54/certificate-ripper",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/neoss",
+      "name": "neoss",
+      "url": "https://github.com/PabloLec/neoss",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/gg",
+      "name": "gg",
+      "url": "https://github.com/mzz2017/gg",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/rustnet",
+      "name": "rustnet",
+      "url": "https://github.com/domcyrus/rustnet",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/sshuttle",
+      "name": "sshuttle",
+      "url": "https://github.com/sshuttle/sshuttle",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/tldx",
+      "name": "tldx",
+      "url": "https://github.com/brandonyoungdev/tldx",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/network-utilities/vortix",
+      "name": "vortix",
+      "url": "https://github.com/Harry-kp/vortix",
+      "category": "Utilities",
+      "subgroup": "Network Utilities"
+    },
+    {
+      "id": "utilities/theming-and-customization/splash-cli",
+      "name": "splash-cli",
+      "url": "https://github.com/splash-cli/splash-cli",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/wallpaper-cli",
+      "name": "wallpaper-cli",
+      "url": "https://github.com/sindresorhus/wallpaper-cli",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/themer",
+      "name": "themer",
+      "url": "https://github.com/mjswensen/themer",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/jackpaper",
+      "name": "JackPaper",
+      "url": "https://github.com/jackel27/jackpaper",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/quickwall",
+      "name": "QuickWall",
+      "url": "https://github.com/deepjyoti30/QuickWall",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/oh-my-posh",
+      "name": "oh-my-posh",
+      "url": "https://ohmyposh.dev",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/starship",
+      "name": "starship",
+      "url": "https://github.com/starship/starship",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/gowall",
+      "name": "gowall",
+      "url": "https://github.com/Achno/gowall",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/theming-and-customization/cwal",
+      "name": "cwal",
+      "url": "https://github.com/nitinbhat972/cwal",
+      "category": "Utilities",
+      "subgroup": "Theming and Customization"
+    },
+    {
+      "id": "utilities/shell-utilities/has",
+      "name": "has",
+      "url": "https://github.com/kdabir/has",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/ultimate-plumber",
+      "name": "Ultimate Plumber",
+      "url": "https://github.com/akavel/up",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/fkill-cli",
+      "name": "fkill-cli",
+      "url": "https://github.com/sindresorhus/fkill-cli",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/task-spooler",
+      "name": "task-spooler",
+      "url": "https://tracker.debian.org/pkg/task-spooler",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/undollar",
+      "name": "undollar",
+      "url": "https://github.com/ImFeelingDucky/undollar",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/pipe-exec",
+      "name": "pipe_exec",
+      "url": "https://github.com/koraa/pipe_exec",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/intelli-shell",
+      "name": "intelli-shell",
+      "url": "https://github.com/lasantosr/intelli-shell",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/envio",
+      "name": "envio",
+      "url": "https://github.com/envio-cli/envio",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/await",
+      "name": "await",
+      "url": "https://github.com/slavaGanzin/await",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/shell-utilities/aha",
+      "name": "aha",
+      "url": "https://github.com/theZiz/aha",
+      "category": "Utilities",
+      "subgroup": "Shell Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/fastfetch",
+      "name": "fastfetch",
+      "url": "https://github.com/fastfetch-cli/fastfetch",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/battery-level-cli",
+      "name": "battery-level-cli",
+      "url": "https://github.com/gillstrom/battery-level-cli",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/brightness-cli",
+      "name": "brightness-cli",
+      "url": "https://github.com/kevva/brightness-cli",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/clipboard",
+      "name": "Clipboard",
+      "url": "https://github.com/Slackadays/Clipboard",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/yank",
+      "name": "yank",
+      "url": "https://github.com/mptre/yank",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/screensaver",
+      "name": "screensaver",
+      "url": "https://github.com/gillstrom/screensaver",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/google-font-installer",
+      "name": "google-font-installer",
+      "url": "https://github.com/lordgiotto/google-font-installer",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/glances",
+      "name": "glances",
+      "url": "https://nicolargo.github.io/glances/",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/tiptop",
+      "name": "tiptop",
+      "url": "https://github.com/nschloe/tiptop",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/system-interaction-utilities/gzip-size-cli",
+      "name": "gzip-size-cli",
+      "url": "https://github.com/sindresorhus/gzip-size-cli",
+      "category": "Utilities",
+      "subgroup": "System Interaction Utilities"
+    },
+    {
+      "id": "utilities/markdown/doctoc",
+      "name": "DocToc",
+      "url": "https://github.com/thlorenz/doctoc",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/grip",
+      "name": "grip",
+      "url": "https://github.com/joeyespo/grip",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/mdv",
+      "name": "mdv",
+      "url": "https://github.com/axiros/terminal_markdown_viewer",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/glow",
+      "name": "glow",
+      "url": "https://github.com/charmbracelet/glow",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/gtree",
+      "name": "gtree",
+      "url": "https://github.com/ddddddO/gtree",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/jimmy",
+      "name": "Jimmy",
+      "url": "https://github.com/marph91/jimmy",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/mq",
+      "name": "mq",
+      "url": "https://github.com/harehare/mq",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/markdown/mcat",
+      "name": "mcat",
+      "url": "https://github.com/Skardyy/mcat",
+      "category": "Utilities",
+      "subgroup": "Markdown"
+    },
+    {
+      "id": "utilities/security/pass",
+      "name": "pass",
+      "url": "https://www.passwordstore.org",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/security/gopass",
+      "name": "gopass",
+      "url": "https://github.com/gopasspw/gopass",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/security/xiringuito",
+      "name": "xiringuito",
+      "url": "https://github.com/ivanilves/xiringuito",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/security/hasha-cli",
+      "name": "hasha-cli",
+      "url": "https://github.com/sindresorhus/hasha-cli",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/security/ots",
+      "name": "ots",
+      "url": "https://github.com/sniptt-official/ots",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/security/andcli",
+      "name": "andcli",
+      "url": "https://github.com/tjblackheart/andcli",
+      "category": "Utilities",
+      "subgroup": "Security"
+    },
+    {
+      "id": "utilities/math/mdlt",
+      "name": "mdlt",
+      "url": "https://github.com/metadelta/mdlt",
+      "category": "Utilities",
+      "subgroup": "Math"
+    },
+    {
+      "id": "utilities/math/qalculate",
+      "name": "Qalculate",
+      "url": "https://github.com/Qalculate/libqalculate",
+      "category": "Utilities",
+      "subgroup": "Math"
+    },
+    {
+      "id": "utilities/math/numr",
+      "name": "numr",
+      "url": "https://github.com/nasedkinpv/numr",
+      "category": "Utilities",
+      "subgroup": "Math"
+    },
+    {
+      "id": "utilities/academia/papis",
+      "name": "papis",
+      "url": "https://github.com/papis/papis",
+      "category": "Utilities",
+      "subgroup": "Academia"
+    },
+    {
+      "id": "utilities/academia/pubs",
+      "name": "pubs",
+      "url": "https://github.com/pubs/pubs",
+      "category": "Utilities",
+      "subgroup": "Academia"
+    },
+    {
+      "id": "utilities/academia/onecite",
+      "name": "OneCite",
+      "url": "https://github.com/HzaCode/OneCite",
+      "category": "Utilities",
+      "subgroup": "Academia"
+    },
+    {
+      "id": "utilities/weather/wttr-in",
+      "name": "wttr.in",
+      "url": "https://github.com/chubin/wttr.in",
+      "category": "Utilities",
+      "subgroup": "Weather"
+    },
+    {
+      "id": "utilities/weather/wego",
+      "name": "wego",
+      "url": "https://github.com/schachmat/wego",
+      "category": "Utilities",
+      "subgroup": "Weather"
+    },
+    {
+      "id": "utilities/weather/weather-cli",
+      "name": "weather-cli",
+      "url": "https://github.com/riyadhalnur/weather-cli",
+      "category": "Utilities",
+      "subgroup": "Weather"
+    },
+    {
+      "id": "utilities/weather/weathr",
+      "name": "weathr",
+      "url": "https://github.com/veirt/weathr",
+      "category": "Utilities",
+      "subgroup": "Weather"
+    },
+    {
+      "id": "utilities/weather/linecast",
+      "name": "linecast",
+      "url": "https://github.com/ashuttl/linecast",
+      "category": "Utilities",
+      "subgroup": "Weather"
+    },
+    {
+      "id": "utilities/browser-replacement/s",
+      "name": "s",
+      "url": "https://github.com/zquestz/s",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/hget",
+      "name": "hget",
+      "url": "https://github.com/bevacqua/hget",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/mapscii",
+      "name": "mapscii",
+      "url": "https://github.com/rastapasta/mapscii",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/nasa-cli",
+      "name": "nasa-cli",
+      "url": "https://github.com/xxczaki/nasa-cli",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/getnews-tech",
+      "name": "getnews.tech",
+      "url": "https://github.com/omgimanerd/getnews.tech",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/trino",
+      "name": "trino",
+      "url": "https://github.com/eneserdogan/trino",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/browser-replacement/translate-shell",
+      "name": "translate-shell",
+      "url": "https://github.com/soimort/translate-shell",
+      "category": "Utilities",
+      "subgroup": "Browser Replacement"
+    },
+    {
+      "id": "utilities/internet-speedtest/speedtest-net",
+      "name": "speedtest-net",
+      "url": "https://github.com/ddsol/speedtest.net",
+      "category": "Utilities",
+      "subgroup": "Internet Speedtest"
+    },
+    {
+      "id": "utilities/internet-speedtest/speed-test",
+      "name": "speed-test",
+      "url": "https://github.com/sindresorhus/speed-test",
+      "category": "Utilities",
+      "subgroup": "Internet Speedtest"
+    },
+    {
+      "id": "utilities/internet-speedtest/speedtest-cli",
+      "name": "speedtest-cli",
+      "url": "https://github.com/sivel/speedtest-cli",
+      "category": "Utilities",
+      "subgroup": "Internet Speedtest"
+    },
+    {
+      "id": "utilities/internet-speedtest/bandwhich",
+      "name": "bandwhich",
+      "url": "https://github.com/imsnif/bandwhich",
+      "category": "Utilities",
+      "subgroup": "Internet Speedtest"
+    },
+    {
+      "id": "utilities/science/periodic-table-cli",
+      "name": "periodic-table-cli",
+      "url": "https://github.com/spirometaxas/periodic-table-cli",
+      "category": "Utilities",
+      "subgroup": "Science"
+    },
+    {
+      "id": "utilities/science/astroterm",
+      "name": "astroterm",
+      "url": "https://github.com/da-luce/astroterm",
+      "category": "Utilities",
+      "subgroup": "Science"
+    },
+    {
+      "id": "utilities/science/birda",
+      "name": "birda",
+      "url": "https://github.com/tphakala/birda",
+      "category": "Utilities",
+      "subgroup": "Science"
+    },
+    {
+      "id": "utilities/professional-resume/resumx",
+      "name": "resumx",
+      "url": "https://github.com/resumx/resumx",
+      "category": "Utilities",
+      "subgroup": "Professional: Resume"
+    },
+    {
+      "id": "utilities/professional-resume/yamlresume",
+      "name": "YAMLResume",
+      "url": "https://github.com/yamlresume/yamlresume",
+      "category": "Utilities",
+      "subgroup": "Professional: Resume"
+    },
+    {
+      "id": "utilities/backup/shallow-backup",
+      "name": "shallow-backup",
+      "url": "https://github.com/alichtman/shallow-backup",
+      "category": "Utilities",
+      "subgroup": "Backup"
+    },
+    {
+      "id": "utilities/backup/plakar",
+      "name": "Plakar",
+      "url": "https://github.com/PlakarKorp/plakar",
+      "category": "Utilities",
+      "subgroup": "Backup"
+    },
+    {
+      "id": "command-line-learning/cmdchallenge",
+      "name": "cmdchallenge",
+      "url": "https://cmdchallenge.com",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/explainshell",
+      "name": "explainshell",
+      "url": "https://explainshell.com",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/howdoi",
+      "name": "howdoi",
+      "url": "https://github.com/gleitz/howdoi",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/how2",
+      "name": "how2",
+      "url": "https://github.com/santinic/how2",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/the-fuck",
+      "name": "The Fuck",
+      "url": "https://github.com/nvbn/thefuck",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/tldr",
+      "name": "tldr",
+      "url": "https://github.com/tldr-pages/tldr",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/wat",
+      "name": "Wat",
+      "url": "https://github.com/dthree/wat",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/teachcode",
+      "name": "teachcode",
+      "url": "https://github.com/madlabsinc/teachcode",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/navi",
+      "name": "navi",
+      "url": "https://github.com/denisidoro/navi",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/yai",
+      "name": "yai",
+      "url": "https://github.com/ekkinox/yai",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "command-line-learning/linux-command-library",
+      "name": "Linux Command Library",
+      "url": "https://linuxcommandlibrary.com",
+      "category": "Command Line Learning"
+    },
+    {
+      "id": "data-manipulation/visidata",
+      "name": "visidata",
+      "url": "https://github.com/saulpw/visidata",
+      "category": "Data Manipulation"
+    },
+    {
+      "id": "data-manipulation/sc-im",
+      "name": "sc-im",
+      "url": "https://github.com/andmarti1424/sc-im",
+      "category": "Data Manipulation"
+    },
+    {
+      "id": "data-manipulation/nless",
+      "name": "nless",
+      "url": "https://github.com/mpryor/nothing-less",
+      "category": "Data Manipulation"
+    },
+    {
+      "id": "data-manipulation/processors/jq",
+      "name": "jq",
+      "url": "https://github.com/stedolan/jq",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/yq",
+      "name": "yq",
+      "url": "https://github.com/kislyuk/yq",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/dasel",
+      "name": "dasel",
+      "url": "https://github.com/tomwright/dasel",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/yaml-cli",
+      "name": "yaml-cli",
+      "url": "https://github.com/pandastrike/yaml-cli",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/ramda-cli",
+      "name": "ramda-cli",
+      "url": "https://github.com/raine/ramda-cli",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/xq",
+      "name": "xq",
+      "url": "https://github.com/sibprogrammer/xq",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/processors/mq",
+      "name": "mq",
+      "url": "https://github.com/harehare/mq",
+      "category": "Data Manipulation",
+      "subgroup": "Processors"
+    },
+    {
+      "id": "data-manipulation/json/jp",
+      "name": "jp",
+      "url": "https://github.com/therealklanni/jp",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/fx",
+      "name": "fx",
+      "url": "https://github.com/antonmedv/fx",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/vj",
+      "name": "vj",
+      "url": "https://github.com/busyloop/vj",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/underscore-cli",
+      "name": "underscore-cli",
+      "url": "https://github.com/ddopson/underscore-cli",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/strip-json-comments-cli",
+      "name": "strip-json-comments-cli",
+      "url": "https://github.com/sindresorhus/strip-json-comments-cli",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/groq",
+      "name": "GROQ",
+      "url": "https://github.com/sanity-io/groq-cli",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/gron",
+      "name": "gron",
+      "url": "https://github.com/tomnomnom/gron",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/json/config-file-validator",
+      "name": "config-file-validator",
+      "url": "https://github.com/Boeing/config-file-validator",
+      "category": "Data Manipulation",
+      "subgroup": "JSON"
+    },
+    {
+      "id": "data-manipulation/yaml/dyff",
+      "name": "dyff",
+      "url": "https://github.com/homeport/dyff",
+      "category": "Data Manipulation",
+      "subgroup": "YAML"
+    },
+    {
+      "id": "data-manipulation/yaml/config-file-validator",
+      "name": "config-file-validator",
+      "url": "https://github.com/Boeing/config-file-validator",
+      "category": "Data Manipulation",
+      "subgroup": "YAML"
+    },
+    {
+      "id": "data-manipulation/columns/parse-columns-cli",
+      "name": "parse-columns-cli",
+      "url": "https://github.com/sindresorhus/parse-columns-cli",
+      "category": "Data Manipulation",
+      "subgroup": "Columns"
+    },
+    {
+      "id": "data-manipulation/columns/q",
+      "name": "q",
+      "url": "https://harelba.github.io/q/",
+      "category": "Data Manipulation",
+      "subgroup": "Columns"
+    },
+    {
+      "id": "data-manipulation/text/figlet",
+      "name": "figlet",
+      "url": "https://www.figlet.org",
+      "category": "Data Manipulation",
+      "subgroup": "Text"
+    },
+    {
+      "id": "data-manipulation/text/stegcloak",
+      "name": "stegcloak",
+      "url": "https://github.com/kurolabs/stegcloak",
+      "category": "Data Manipulation",
+      "subgroup": "Text"
+    },
+    {
+      "id": "files-and-directories/file-managers/ranger",
+      "name": "ranger",
+      "url": "https://github.com/ranger/ranger",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/midnight-commander",
+      "name": "midnight-commander",
+      "url": "https://github.com/MidnightCommander/mc",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/vifm",
+      "name": "Vifm",
+      "url": "https://vifm.info/",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/nnn",
+      "name": "nnn",
+      "url": "https://github.com/jarun/nnn",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/lf",
+      "name": "lf",
+      "url": "https://github.com/gokcehan/lf",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/clifm",
+      "name": "clifm",
+      "url": "https://github.com/leo-arch/clifm",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/far2l",
+      "name": "far2l",
+      "url": "https://github.com/elfmz/far2l",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/yazi",
+      "name": "yazi",
+      "url": "https://github.com/sxyazi/yazi",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/xplr",
+      "name": "xplr",
+      "url": "https://github.com/sayanarijit/xplr",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/file-managers/elio",
+      "name": "elio",
+      "url": "https://github.com/elio-fm/elio",
+      "category": "Files and Directories",
+      "subgroup": "File Managers"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/trash-cli",
+      "name": "trash-cli",
+      "url": "https://github.com/sindresorhus/trash-cli",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/empty-trash-cli",
+      "name": "empty-trash-cli",
+      "url": "https://github.com/sindresorhus/empty-trash-cli",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/del-cli",
+      "name": "del-cli",
+      "url": "https://github.com/sindresorhus/del-cli",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/cpy-cli",
+      "name": "cpy-cli",
+      "url": "https://github.com/sindresorhus/cpy-cli",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/rename-cli",
+      "name": "rename-cli",
+      "url": "https://github.com/jhotmann/node-rename-cli",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/renameutils",
+      "name": "renameutils",
+      "url": "https://www.nongnu.org/renameutils/",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/deleting-copying-and-renaming/nomino",
+      "name": "nomino",
+      "url": "https://github.com/yaa110/nomino",
+      "category": "Files and Directories",
+      "subgroup": "Deleting, Copying, and Renaming"
+    },
+    {
+      "id": "files-and-directories/disk-usage/diskonaut",
+      "name": "diskonaut",
+      "url": "https://github.com/imsnif/diskonaut",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/dua-cli",
+      "name": "dua-cli",
+      "url": "https://github.com/Byron/dua-cli",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/duf",
+      "name": "duf",
+      "url": "https://github.com/muesli/duf",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/dust",
+      "name": "dust",
+      "url": "https://github.com/bootandy/dust",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/dutree",
+      "name": "dutree",
+      "url": "https://github.com/nachoparker/dutree",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/ncdu",
+      "name": "NCDu",
+      "url": "https://dev.yorhel.nl/ncdu",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/disk-usage/darya",
+      "name": "darya",
+      "url": "https://github.com/mrkatebzadeh/darya",
+      "category": "Files and Directories",
+      "subgroup": "Disk Usage"
+    },
+    {
+      "id": "files-and-directories/files/chokidar-cli",
+      "name": "chokidar-cli",
+      "url": "https://github.com/open-cli-tools/chokidar-cli",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/file-type-cli",
+      "name": "file-type-cli",
+      "url": "https://github.com/sindresorhus/file-type-cli",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/bat",
+      "name": "bat",
+      "url": "https://github.com/sharkdp/bat",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/unix-permissions",
+      "name": "unix-permissions",
+      "url": "https://github.com/ehmicky/unix-permissions",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/transmission-cli",
+      "name": "transmission-cli",
+      "url": "https://transmissionbt.com",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/webtorrent-cli",
+      "name": "webtorrent-cli",
+      "url": "https://github.com/feross/webtorrent-cli",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/entr",
+      "name": "entr",
+      "url": "https://github.com/eradman/entr",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/organize-cli",
+      "name": "organize-cli",
+      "url": "https://github.com/ManrajGrover/organize-cli",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/organize-rt",
+      "name": "organize-rt",
+      "url": "https://gitlab.com/foxido/organize-rt",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/recoverpy",
+      "name": "RecoverPy",
+      "url": "https://github.com/PabloLec/RecoverPy",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/f2",
+      "name": "f2",
+      "url": "https://github.com/ayoisaiah/f2",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/scc",
+      "name": "scc",
+      "url": "https://github.com/boyter/scc",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/files/chkbit",
+      "name": "chkbit",
+      "url": "https://laktak.github.io/chkbit/",
+      "category": "Files and Directories",
+      "subgroup": "Files"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/rclone",
+      "name": "rclone",
+      "url": "https://github.com/ncw/rclone",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/ffsend",
+      "name": "ffsend",
+      "url": "https://github.com/timvisee/ffsend",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/share-cli",
+      "name": "share-cli",
+      "url": "https://github.com/marionebl/share-cli",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/google-drive-upload",
+      "name": "google-drive-upload",
+      "url": "https://github.com/labbots/google-drive-upload",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/gdrive-downloader",
+      "name": "gdrive-downloader",
+      "url": "https://github.com/Akianonymus/gdrive-downloader",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/portal",
+      "name": "portal",
+      "url": "https://github.com/ZinoKader/portal",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/shbin",
+      "name": "shbin",
+      "url": "https://github.com/Shiphero/shbin/",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/sharing",
+      "name": "sharing",
+      "url": "https://github.com/parvardegr/sharing",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/ncp",
+      "name": "ncp",
+      "url": "https://github.com/kha7iq/ncp",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/share",
+      "name": "share",
+      "url": "https://github.com/beavailable/share",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/shuk",
+      "name": "shuk",
+      "url": "https://shuk.rs",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/croc",
+      "name": "croc",
+      "url": "https://github.com/schollz/croc",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/file-sync-sharing/filecast",
+      "name": "filecast",
+      "url": "https://github.com/gistrec/filecast",
+      "category": "Files and Directories",
+      "subgroup": "File Sync/Sharing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/alder",
+      "name": "alder",
+      "url": "https://github.com/aweary/alder",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/eza",
+      "name": "eza",
+      "url": "https://github.com/eza-community/eza",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/tre",
+      "name": "tre",
+      "url": "https://github.com/dduan/tre",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/ll",
+      "name": "ll",
+      "url": "https://github.com/antonmedv/ll",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/lsd",
+      "name": "lsd",
+      "url": "https://github.com/Peltoche/lsd",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/lla",
+      "name": "lla",
+      "url": "https://github.com/triyanox/lla",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/pls",
+      "name": "pls",
+      "url": "https://github.com/pls-rs/pls",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-listing/treepp",
+      "name": "treepp",
+      "url": "https://github.com/Water-Run/treepp",
+      "category": "Files and Directories",
+      "subgroup": "Directory Listing"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/autojump",
+      "name": "autojump",
+      "url": "https://github.com/wting/autojump",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/pm",
+      "name": "pm",
+      "url": "https://github.com/Angelmmiguel/pm",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/z",
+      "name": "z",
+      "url": "https://github.com/rupa/z",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/pathpicker",
+      "name": "PathPicker",
+      "url": "https://github.com/facebook/pathpicker/",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/fz",
+      "name": "fz",
+      "url": "https://github.com/changyuheng/fz.sh",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/goto",
+      "name": "goto",
+      "url": "https://github.com/iridakos/goto",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/z-lua",
+      "name": "z.lua",
+      "url": "https://github.com/skywind3000/z.lua",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/zoxide",
+      "name": "zoxide",
+      "url": "https://github.com/ajeetdsouza/zoxide",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/directory-navigation/tere",
+      "name": "tere",
+      "url": "https://github.com/mgunyho/tere",
+      "category": "Files and Directories",
+      "subgroup": "Directory Navigation"
+    },
+    {
+      "id": "files-and-directories/search/happyfinder",
+      "name": "happyfinder",
+      "url": "https://github.com/hugows/hf",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/find-up-cli",
+      "name": "find-up-cli",
+      "url": "https://github.com/sindresorhus/find-up-cli",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/ripgrep",
+      "name": "ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/fzf",
+      "name": "fzf",
+      "url": "https://github.com/junegunn/fzf",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/fselect",
+      "name": "fselect",
+      "url": "https://github.com/jhspetersson/fselect",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/fd",
+      "name": "fd",
+      "url": "https://github.com/sharkdp/fd",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/broot",
+      "name": "broot",
+      "url": "https://github.com/Canop/broot",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/rare",
+      "name": "rare",
+      "url": "https://github.com/zix99/rare",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/skim",
+      "name": "skim",
+      "url": "https://github.com/lotabout/skim",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/ast-grep",
+      "name": "ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/television",
+      "name": "television",
+      "url": "https://github.com/alexpasmantier/television",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/srgn",
+      "name": "srgn",
+      "url": "https://github.com/alexpovel/srgn/",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/rawhide",
+      "name": "rawhide",
+      "url": "https://github.com/raforg/rawhide",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/semantic-grep",
+      "name": "semantic-grep",
+      "url": "https://github.com/arunsupe/semantic-grep",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/reflex",
+      "name": "reflex",
+      "url": "https://github.com/reflex-search/reflex",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/vexor",
+      "name": "Vexor",
+      "url": "https://github.com/scarletkc/vexor",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "files-and-directories/search/ygrep",
+      "name": "ygrep",
+      "url": "https://github.com/yetidevworks/ygrep",
+      "category": "Files and Directories",
+      "subgroup": "Search"
+    },
+    {
+      "id": "version-control/snowfs",
+      "name": "SnowFS",
+      "url": "https://github.com/snowtrack/snowfs",
+      "category": "Version Control"
+    },
+    {
+      "id": "version-control/git/git-commander",
+      "name": "git commander",
+      "url": "https://github.com/golbin/git-commander",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/git-stats",
+      "name": "git-stats",
+      "url": "https://github.com/IonicaBizau/git-stats",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/dev-time",
+      "name": "dev-time",
+      "url": "https://github.com/samverschueren/dev-time-cli",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/tig",
+      "name": "tig",
+      "url": "https://github.com/jonas/tig",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/grv",
+      "name": "grv",
+      "url": "https://github.com/rgburke/grv",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/git-standup",
+      "name": "git-standup",
+      "url": "https://github.com/kamranahmedse/git-standup",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/git-secret",
+      "name": "git-secret",
+      "url": "https://github.com/sobolevn/git-secret",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/gitlab-cli",
+      "name": "gitlab-cli",
+      "url": "https://github.com/vishwanatharondekar/gitlab-cli",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/git-extras",
+      "name": "git-extras",
+      "url": "https://github.com/tj/git-extras",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/gita",
+      "name": "gita",
+      "url": "https://github.com/nosarthur/gita",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/readme-md-generator",
+      "name": "readme-md-generator",
+      "url": "https://github.com/kefranabg/readme-md-generator",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/semantic-git-commit-cli",
+      "name": "semantic-git-commit-cli",
+      "url": "https://github.com/JPeer264/node-semantic-git-commit-cli",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/import-github-labels-cli",
+      "name": "import-github-labels-cli",
+      "url": "https://github.com/abhijithvijayan/import-github-labels-cli",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/git-all-branches",
+      "name": "git-all-branches",
+      "url": "https://github.com/zacanger/git-all-branches",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/czg",
+      "name": "czg",
+      "url": "https://github.com/Zhengqbbb/cz-git/tree/main/packages/cli",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/lazygit",
+      "name": "lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/bash-git-prompt",
+      "name": "bash-git-prompt",
+      "url": "https://github.com/magicmonty/bash-git-prompt",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/gitui",
+      "name": "gitui",
+      "url": "https://github.com/extrawurst/gitui",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/ggc",
+      "name": "ggc",
+      "url": "https://github.com/bmf-san/ggc",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/ai-git-narrator",
+      "name": "AI Git Narrator",
+      "url": "https://github.com/pmusolino/AI-Git-Narrator",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/git/gibr",
+      "name": "gibr",
+      "url": "https://github.com/ytreister/gibr",
+      "category": "Version Control",
+      "subgroup": "Git"
+    },
+    {
+      "id": "version-control/github/gh",
+      "name": "gh",
+      "url": "https://cli.github.com",
+      "category": "Version Control",
+      "subgroup": "GitHub"
+    },
+    {
+      "id": "version-control/github/cli-github",
+      "name": "cli-github",
+      "url": "https://github.com/IonicaBizau/cli-github",
+      "category": "Version Control",
+      "subgroup": "GitHub"
+    },
+    {
+      "id": "version-control/github/hub",
+      "name": "hub",
+      "url": "https://github.com/github/hub",
+      "category": "Version Control",
+      "subgroup": "GitHub"
+    },
+    {
+      "id": "version-control/github/git-labelmaker",
+      "name": "git-labelmaker",
+      "url": "https://github.com/himynameisdave/git-labelmaker",
+      "category": "Version Control",
+      "subgroup": "GitHub"
+    },
+    {
+      "id": "version-control/github/gitfetch",
+      "name": "gitfetch",
+      "url": "https://github.com/Matars/gitfetch",
+      "category": "Version Control",
+      "subgroup": "GitHub"
+    },
+    {
+      "id": "version-control/emoji/gitmoji-cli",
+      "name": "gitmoji-cli",
+      "url": "https://github.com/carloscuesta/gitmoji-cli",
+      "category": "Version Control",
+      "subgroup": "Emoji"
+    },
+    {
+      "id": "version-control/emoji/gitmoji-changelog",
+      "name": "gitmoji-changelog",
+      "url": "https://github.com/frinyvonnick/gitmoji-changelog",
+      "category": "Version Control",
+      "subgroup": "Emoji"
+    },
+    {
+      "id": "images/svgo",
+      "name": "SVGO",
+      "url": "https://github.com/svg/svgo",
+      "category": "Images"
+    },
+    {
+      "id": "images/carbon-now-cli",
+      "name": "carbon-now-cli",
+      "url": "https://github.com/mixn/carbon-now-cli",
+      "category": "Images"
+    },
+    {
+      "id": "images/imgur-uploader-cli",
+      "name": "imgur-uploader-cli",
+      "url": "https://github.com/kevva/imgur-uploader-cli",
+      "category": "Images"
+    },
+    {
+      "id": "images/pageres-cli",
+      "name": "pageres-cli",
+      "url": "https://github.com/sindresorhus/pageres-cli",
+      "category": "Images"
+    },
+    {
+      "id": "images/optimizt",
+      "name": "optimizt",
+      "url": "https://github.com/343dev/optimizt",
+      "category": "Images"
+    },
+    {
+      "id": "images/freeze",
+      "name": "freeze",
+      "url": "https://github.com/charmbracelet/freeze",
+      "category": "Images"
+    },
+    {
+      "id": "images/rclip",
+      "name": "rclip",
+      "url": "https://github.com/yurijmikhalevich/rclip",
+      "category": "Images"
+    },
+    {
+      "id": "images/gif-creation/gifgen",
+      "name": "gifgen",
+      "url": "https://github.com/lukechilds/gifgen",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/gifsicle",
+      "name": "gifsicle",
+      "url": "https://github.com/kohler/gifsicle",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/ttygif-icholy",
+      "name": "ttygif",
+      "url": "https://github.com/icholy/ttygif",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/ttygif-sugyan",
+      "name": "ttygif",
+      "url": "https://github.com/sugyan/ttygif",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/ttystudio",
+      "name": "ttystudio",
+      "url": "https://github.com/chjj/ttystudio",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/asciinema",
+      "name": "asciinema",
+      "url": "https://github.com/asciinema/asciinema",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/gif-creation/givegif",
+      "name": "givegif",
+      "url": "https://github.com/passy/givegif",
+      "category": "Images",
+      "subgroup": "Gif Creation"
+    },
+    {
+      "id": "images/image-conversion/imagemagick",
+      "name": "imagemagick",
+      "url": "https://imagemagick.org",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "images/image-conversion/imgp",
+      "name": "imgp",
+      "url": "https://github.com/jarun/imgp",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "images/image-conversion/korkut",
+      "name": "korkut",
+      "url": "https://github.com/oguzhaninan/korkut",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "images/image-conversion/pdfjuicer",
+      "name": "pdfjuicer",
+      "url": "https://github.com/dmikhr/pdfjuicer",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "images/image-conversion/gowall",
+      "name": "gowall",
+      "url": "https://github.com/Achno/gowall",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "images/image-conversion/img2ascii",
+      "name": "img2ascii",
+      "url": "https://github.com/JosefVesely/Image-to-ASCII",
+      "category": "Images",
+      "subgroup": "Image Conversion"
+    },
+    {
+      "id": "screensavers/cmatrix",
+      "name": "cmatrix",
+      "url": "https://github.com/Treri/cmatrix",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/pipes-sh",
+      "name": "pipes.sh",
+      "url": "https://github.com/pipeseroni/pipes.sh",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/yulelog",
+      "name": "YuleLog",
+      "url": "https://github.com/Duroktar/YuleLog",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/cli-fireplace",
+      "name": "cli-fireplace",
+      "url": "https://github.com/dolsup/cli-fireplace",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/gitlogue",
+      "name": "gitlogue",
+      "url": "https://github.com/unhappychoice/gitlogue",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/drift",
+      "name": "drift",
+      "url": "https://github.com/phlx0/drift",
+      "category": "Screensavers"
+    },
+    {
+      "id": "screensavers/cbirds",
+      "name": "cbirds",
+      "url": "https://github.com/clainstone/cbirds",
+      "category": "Screensavers"
+    },
+    {
+      "id": "graphics/cli-mandelbrot",
+      "name": "cli-mandelbrot",
+      "url": "https://github.com/danyshaanan/cli-mandelbrot",
+      "category": "Graphics"
+    },
+    {
+      "id": "graphics/sparkly-cli",
+      "name": "sparkly-cli",
+      "url": "https://github.com/sindresorhus/sparkly-cli",
+      "category": "Graphics"
+    },
+    {
+      "id": "graphics/pastel",
+      "name": "pastel",
+      "url": "https://github.com/sharkdp/pastel",
+      "category": "Graphics"
+    },
+    {
+      "id": "graphics/lowcharts",
+      "name": "lowcharts",
+      "url": "https://github.com/juan-leon/lowcharts",
+      "category": "Graphics"
+    },
+    {
+      "id": "just-for-fun/quote-cli",
+      "name": "quote-cli",
+      "url": "https://github.com/riyadhalnur/quote-cli",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/fortune",
+      "name": "fortune",
+      "url": "https://github.com/shlomif/fortune-mod",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/ponysay",
+      "name": "ponysay",
+      "url": "https://github.com/erkin/ponysay",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/yosay",
+      "name": "yosay",
+      "url": "https://github.com/yeoman/yosay",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/lolcat",
+      "name": "lolcat",
+      "url": "https://github.com/busyloop/lolcat",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/terminaltexteffects",
+      "name": "terminaltexteffects",
+      "url": "https://github.com/ChrisBuilds/terminaltexteffects",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/text-meme",
+      "name": "text-meme",
+      "url": "https://github.com/beatfreaker/text-meme-cli",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/dankcli",
+      "name": "dankcli",
+      "url": "https://github.com/sggts04/dankcli",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/ricksay",
+      "name": "ricksay",
+      "url": "https://github.com/roma-guru/ricksay",
+      "category": "Just for Fun"
+    },
+    {
+      "id": "just-for-fun/emoji/emoj",
+      "name": "emoj",
+      "url": "https://github.com/sindresorhus/emoj",
+      "category": "Just for Fun",
+      "subgroup": "Emoji"
+    },
+    {
+      "id": "just-for-fun/emoji/emoji-finder",
+      "name": "emoji-finder",
+      "url": "https://github.com/dematerializer/emoji-finder",
+      "category": "Just for Fun",
+      "subgroup": "Emoji"
+    },
+    {
+      "id": "just-for-fun/emoji/oji",
+      "name": "oji",
+      "url": "https://github.com/xxczaki/oji",
+      "category": "Just for Fun",
+      "subgroup": "Emoji"
+    },
+    {
+      "id": "ai/agents/greywall",
+      "name": "greywall",
+      "url": "https://github.com/GreyhavenHQ/greywall",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/agent-of-empires",
+      "name": "agent-of-empires",
+      "url": "https://github.com/njbrake/agent-of-empires",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/agent-deck",
+      "name": "agent-deck",
+      "url": "https://github.com/asheshgoplani/agent-deck",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/sugar",
+      "name": "Sugar",
+      "url": "https://github.com/roboticforce/sugar",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/shep",
+      "name": "Shep",
+      "url": "https://github.com/shep-ai/cli",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/inkos",
+      "name": "InkOS",
+      "url": "https://github.com/Narcooo/inkos/blob/master/README.en.md",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/coi",
+      "name": "coi",
+      "url": "https://github.com/mensfeld/code-on-incus",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/agentify",
+      "name": "agentify",
+      "url": "https://github.com/koriyoshi2041/agentify",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/actionbook",
+      "name": "actionbook",
+      "url": "https://github.com/actionbook/actionbook",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/lean-ctx",
+      "name": "lean-ctx",
+      "url": "https://github.com/yvgude/lean-ctx",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/hcom",
+      "name": "hcom",
+      "url": "https://github.com/aannoo/hcom",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/toktrack",
+      "name": "toktrack",
+      "url": "https://github.com/mag123c/toktrack",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/opencode",
+      "name": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/nanocoder",
+      "name": "Nanocoder",
+      "url": "https://github.com/Nano-Collective/nanocoder",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/faf-cli",
+      "name": "faf-cli",
+      "url": "https://github.com/Wolfe-Jam/faf-cli",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/agentty",
+      "name": "agentty",
+      "url": "https://github.com/1ay1/agentty",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/bosun",
+      "name": "bosun",
+      "url": "https://github.com/yetidevworks/bosun",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/keen-code",
+      "name": "Keen Code",
+      "url": "https://github.com/mochow13/keen-code",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/agents/agentbridge",
+      "name": "AgentBridge",
+      "url": "https://github.com/raysonmeng/agent-bridge",
+      "category": "AI",
+      "subgroup": "Agents"
+    },
+    {
+      "id": "ai/llm-interaction/aye-chat",
+      "name": "aye-chat",
+      "url": "https://github.com/acrotron/aye-chat",
+      "category": "AI",
+      "subgroup": "LLM Interaction"
+    },
+    {
+      "id": "ai/llm-interaction/cmd-ai",
+      "name": "cmd-ai",
+      "url": "https://github.com/BrodaNoel/cmd-ai",
+      "category": "AI",
+      "subgroup": "LLM Interaction"
+    },
+    {
+      "id": "ai/llm-interaction/lilbee",
+      "name": "lilbee",
+      "url": "https://github.com/tobocop2/lilbee",
+      "category": "AI",
+      "subgroup": "LLM Interaction"
+    },
+    {
+      "id": "other-resources/x-cmd",
+      "name": "x-cmd",
+      "url": "https://github.com/x-cmd/x-cmd",
+      "category": "Other Resources"
+    }
+  ],
+  "references": [
+    {
+      "id": "other-resources/awesome-cli-apps-in-a-csv",
+      "name": "awesome-cli-apps-in-a-csv",
+      "url": "https://github.com/toolleeo/awesome-cli-apps-in-a-csv",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/terminal-trove",
+      "name": "Terminal Trove",
+      "url": "https://terminaltrove.com/",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/awesome-shell",
+      "name": "awesome-shell",
+      "url": "https://github.com/alebcay/awesome-shell#readme",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/terminals-are-sexy",
+      "name": "terminals-are-sexy",
+      "url": "https://github.com/k4m4/terminals-are-sexy#readme",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/awesome-zsh-plugins",
+      "name": "awesome-zsh-plugins",
+      "url": "https://github.com/unixorn/awesome-zsh-plugins#readme",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/awesome-nodejs-clis",
+      "name": "awesome-nodejs clis",
+      "url": "https://github.com/sindresorhus/awesome-nodejs#command-line-apps",
+      "category": "Other Resources"
+    },
+    {
+      "id": "other-resources/awesome-git-addons",
+      "name": "awesome-git-addons",
+      "url": "https://github.com/stevemao/awesome-git-addons#readme",
+      "category": "Other Resources"
+    }
+  ]
+}
